@@ -1,0 +1,16 @@
+[
+  "duration",
+  "fwd_packets",
+  "bwd_packets",
+  "fwd_bytes",
+  "bwd_bytes",
+  "bytes_per_s",
+  "packets_per_s",
+  "pkt_len_mean",
+  "pkt_len_std",
+  "fwd_pkt_len_mean",
+  "bwd_pkt_len_mean",
+  "iat_mean",
+  "iat_std",
+  "iat_max"
+]

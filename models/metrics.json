@@ -1,0 +1,271 @@
+{
+  "feature_order": [
+    "duration",
+    "fwd_packets",
+    "bwd_packets",
+    "fwd_bytes",
+    "bwd_bytes",
+    "bytes_per_s",
+    "packets_per_s",
+    "pkt_len_mean",
+    "pkt_len_std",
+    "fwd_pkt_len_mean",
+    "bwd_pkt_len_mean",
+    "iat_mean",
+    "iat_std",
+    "iat_max"
+  ],
+  "split": {
+    "train_rows": 1446893,
+    "test_rows": 578742,
+    "train_frac": 0.7,
+    "embargo": 0.02
+  },
+  "random_forest": {
+    "accuracy": 0.9889899126035435,
+    "precision": 0.99170404343574,
+    "recall": 0.9399712322199137,
+    "f1": 0.9651449013751683,
+    "false_positive_rate": 0.00152200409579964,
+    "roc_auc": 0.9992908068229881,
+    "pr_auc": 0.9970337470327467,
+    "confusion_matrix": {
+      "tn": 484149,
+      "fp": 738,
+      "fn": 5634,
+      "tp": 88221
+    },
+    "threshold": 0.5,
+    "per_label": [
+      {
+        "label": "BENIGN",
+        "n_test": 484887,
+        "flagged": 738,
+        "rate": 0.00152200409579964
+      },
+      {
+        "label": "Bot",
+        "n_test": 374,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "DDoS",
+        "n_test": 35843,
+        "flagged": 35742,
+        "rate": 0.9971821555115364
+      },
+      {
+        "label": "DoS GoldenEye",
+        "n_test": 2878,
+        "flagged": 2506,
+        "rate": 0.8707435719249479
+      },
+      {
+        "label": "DoS Hulk",
+        "n_test": 48153,
+        "flagged": 44460,
+        "rate": 0.9233069590679709
+      },
+      {
+        "label": "DoS Slowhttptest",
+        "n_test": 1452,
+        "flagged": 1230,
+        "rate": 0.8471074380165289
+      },
+      {
+        "label": "DoS slowloris",
+        "n_test": 1475,
+        "flagged": 1260,
+        "rate": 0.8542372881355932
+      },
+      {
+        "label": "FTP - Patator",
+        "n_test": 1661,
+        "flagged": 1632,
+        "rate": 0.9825406381697772
+      },
+      {
+        "label": "Heartbleed",
+        "n_test": 3,
+        "flagged": 2,
+        "rate": 0.6666666666666666
+      },
+      {
+        "label": "Infiltration",
+        "n_test": 10,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "PortScan",
+        "n_test": 538,
+        "flagged": 462,
+        "rate": 0.8587360594795539
+      },
+      {
+        "label": "SSH - Patator",
+        "n_test": 882,
+        "flagged": 823,
+        "rate": 0.9331065759637188
+      },
+      {
+        "label": "Web Attack - Brute Force",
+        "n_test": 399,
+        "flagged": 98,
+        "rate": 0.24561403508771928
+      },
+      {
+        "label": "Web Attack - Sql Injection",
+        "n_test": 5,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "Web Attack - XSS",
+        "n_test": 182,
+        "flagged": 6,
+        "rate": 0.03296703296703297
+      }
+    ],
+    "feature_importance": {
+      "bwd_pkt_len_mean": 0.19738936912642566,
+      "pkt_len_mean": 0.16879464467507035,
+      "pkt_len_std": 0.14735340827927368,
+      "bwd_bytes": 0.08472068642307892,
+      "fwd_pkt_len_mean": 0.06078312001990516,
+      "fwd_packets": 0.05587716197350531,
+      "packets_per_s": 0.049767134155266,
+      "bwd_packets": 0.04803047782904855,
+      "iat_max": 0.047190408424133086,
+      "fwd_bytes": 0.04657243635612488,
+      "iat_mean": 0.0345258182895869,
+      "iat_std": 0.028705332294357046,
+      "duration": 0.01834274824848993,
+      "bytes_per_s": 0.011947253905734454
+    }
+  },
+  "isolation_forest": {
+    "accuracy": 0.8410103293004482,
+    "precision": 0.6363097882422627,
+    "recall": 0.045783389270683504,
+    "f1": 0.08542064249363868,
+    "false_positive_rate": 0.005065097641306119,
+    "roc_auc": 0.9629911030535128,
+    "pr_auc": 0.7681615975693643,
+    "confusion_matrix": {
+      "tn": 482431,
+      "fp": 2456,
+      "fn": 89558,
+      "tp": 4297
+    },
+    "operating_point": "threshold = 99th percentile of benign train scores",
+    "per_label": [
+      {
+        "label": "BENIGN",
+        "n_test": 484887,
+        "flagged": 2456,
+        "rate": 0.005065097641306119
+      },
+      {
+        "label": "Bot",
+        "n_test": 374,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "DDoS",
+        "n_test": 35843,
+        "flagged": 1786,
+        "rate": 0.04982841838015791
+      },
+      {
+        "label": "DoS GoldenEye",
+        "n_test": 2878,
+        "flagged": 392,
+        "rate": 0.13620569840166782
+      },
+      {
+        "label": "DoS Hulk",
+        "n_test": 48153,
+        "flagged": 560,
+        "rate": 0.011629597325192614
+      },
+      {
+        "label": "DoS Slowhttptest",
+        "n_test": 1452,
+        "flagged": 1170,
+        "rate": 0.8057851239669421
+      },
+      {
+        "label": "DoS slowloris",
+        "n_test": 1475,
+        "flagged": 378,
+        "rate": 0.256271186440678
+      },
+      {
+        "label": "FTP - Patator",
+        "n_test": 1661,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "Heartbleed",
+        "n_test": 3,
+        "flagged": 3,
+        "rate": 1.0
+      },
+      {
+        "label": "Infiltration",
+        "n_test": 10,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "PortScan",
+        "n_test": 538,
+        "flagged": 8,
+        "rate": 0.01486988847583643
+      },
+      {
+        "label": "SSH - Patator",
+        "n_test": 882,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "Web Attack - Brute Force",
+        "n_test": 399,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "Web Attack - Sql Injection",
+        "n_test": 5,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      {
+        "label": "Web Attack - XSS",
+        "n_test": 182,
+        "flagged": 0,
+        "rate": 0.0
+      }
+    ]
+  },
+  "xgboost_comparison": {
+    "accuracy": 0.9916854142260282,
+    "precision": 0.9891773702657862,
+    "recall": 0.9592243354110064,
+    "f1": 0.9739706168725794,
+    "false_positive_rate": 0.00203140113057269,
+    "roc_auc": 0.9993802536201872,
+    "pr_auc": 0.9971514169283853,
+    "confusion_matrix": {
+      "tn": 483902,
+      "fp": 985,
+      "fn": 3827,
+      "tp": 90028
+    }
+  }
+}
